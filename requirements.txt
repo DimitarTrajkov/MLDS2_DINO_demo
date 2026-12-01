@@ -1,0 +1,7 @@
+torch>=2.1
+transformers>=4.56
+opencv-python>=4.8
+numpy
+pillow
+requests     # only for DINO_demos2.py (phone camera)
+urllib3      # only for DINO_demos2.py (phone camera)
